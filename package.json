@@ -1,0 +1,25 @@
+{
+  "name": "git-enhanced",
+  "version": "1.0.0",
+  "description": "Install all git power tools at once. One package, four superpowers.",
+  "keywords": ["git", "cli", "tools", "productivity", "meta"],
+  "author": "Larsen Cundric",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/larsencundric/git-enhanced.git"
+  },
+  "homepage": "https://github.com/larsencundric/git-enhanced#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "README.md"
+  ],
+  "dependencies": {
+    "git-who-cli": "^1.0.0",
+    "git-standup-cli": "^1.0.0",
+    "git-nuke-cli": "^1.0.0",
+    "smart-git-undo": "^1.0.0"
+  }
+}
